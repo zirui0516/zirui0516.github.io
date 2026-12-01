@@ -1,0 +1,54 @@
+{
+  "edition": "2025–2026",
+  "journals": {
+    "Computers and Electronics in Agriculture": {
+      "issn": "0168-1699",
+      "letPubId": 2014,
+      "impactFactor": "10.3",
+      "jcrQuartiles": {
+        "Agriculture, Multidisciplinary": "Q1",
+        "Computer Science, Interdisciplinary Applications": "Q1"
+      }
+    },
+    "IEEE Signal Processing Letters": {
+      "issn": "1070-9908",
+      "letPubId": 3353,
+      "impactFactor": "3.6",
+      "jcrQuartiles": {
+        "Engineering, Electrical & Electronic": "Q2"
+      }
+    },
+    "IEEE Transactions on Circuits and Systems for Video Technology": {
+      "issn": "1051-8215",
+      "letPubId": 3369,
+      "impactFactor": "10.8",
+      "jcrQuartiles": {
+        "Engineering, Electrical & Electronic": "Q1"
+      }
+    },
+    "AgriEngineering": {
+      "issn": "2624-7402",
+      "letPubId": 32355,
+      "impactFactor": "3.1",
+      "jcrQuartiles": {
+        "Agricultural Engineering": "Q2"
+      }
+    },
+    "Communications Engineering": {
+      "issn": "2731-3395",
+      "letPubId": 42527,
+      "impactFactor": "7.0",
+      "jcrQuartiles": {
+        "Engineering, Multidisciplinary": "Q1"
+      }
+    },
+    "Genes": {
+      "issn": "2073-4425",
+      "letPubId": 9770,
+      "impactFactor": "3.1",
+      "jcrQuartiles": {
+        "Genetics & Heredity": "Q2"
+      }
+    }
+  }
+}

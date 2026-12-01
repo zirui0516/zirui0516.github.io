@@ -1,0 +1,83 @@
+[
+  {
+    "id": "bod-yolo",
+    "title": "BOD-YOLO: a Mamba-like linear attention and UniRepLknet framework for oriented bee detection and counting in infrared hive imagery",
+    "authors": ["Zirui Fang", "Zixuan Li", "Xiaoxue Wei", "Anping Zheng", "Ruixin Wang", "Yaoming Zhuang", "Qiong Zhou"],
+    "coFirstAuthors": ["Zirui Fang", "Zixuan Li"],
+    "type": "accepted",
+    "venue": "Computers and Electronics in Agriculture",
+    "year": 2026,
+    "shortName": "BOD-YOLO",
+    "figure": "assets/figures/bod-yolo.png",
+    "thumbnail": "assets/figures/bod-yolo-thumb.webp",
+    "alt": "BOD-YOLO model architecture, from an infrared hive image through the backbone and neck to the oriented detection heads. Figure 6.",
+    "tags": [{"text": "Paper", "link": "https://doi.org/10.1016/j.compag.2026.112309"}]
+  },
+  {
+    "id": "med",
+    "title": "Global Context Meets Local Quality: A Mamba-Enhanced Detector for Underwater Imagery",
+    "authors": ["Yaoming Zhuang", "Zirui Fang", "Jiaming Liu", "Zixuan Li", "Weijia Chen", "Yuetong Ma", "Zhanlin Liu", "Qiong Zhou"],
+    "coFirstAuthors": ["Yaoming Zhuang", "Zirui Fang"],
+    "type": "accepted",
+    "venue": "IEEE Signal Processing Letters",
+    "year": 2026,
+    "shortName": "MED",
+    "figure": "assets/figures/med.png",
+    "thumbnail": "assets/figures/med-thumb.webp",
+    "alt": "MED architecture showing its backbone, multiscale fusion neck and underwater detection heads. Figure 1.",
+    "tags": [{"text": "Paper", "link": "https://doi.org/10.1109/LSP.2026.3727946"}, {"text": "Code", "link": "https://github.com/zirui0516/MED"}]
+  },
+  {
+    "id": "a2imdet",
+    "title": "A²IMDet: Asymmetric and Adaptive Information-Preserving Multispectral Detection Framework",
+    "authors": ["Jiaming Liu", "Yaoming Zhuang", "Weijia Chen", "Desheng Sun", "Zirui Fang", "Longyu Ma", "Li Li", "Chengdong Wu", "Zhanlin Liu", "Hao Wu"],
+    "type": "accepted",
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "year": 2026,
+    "shortName": "A²IMDet",
+    "figure": "assets/figures/a2imdet.png",
+    "thumbnail": "assets/figures/a2imdet-thumb.webp",
+    "alt": "A²IMDet architecture with visible and infrared inputs, parallel backbones, fusion modules and a detection head. Figure 2.",
+    "tags": [{"text": "Paper", "link": "https://doi.org/10.1109/TCSVT.2026.3727899"}, {"text": "Code", "link": "https://github.com/JML123123/AIMDet"}]
+  },
+  {
+    "id": "drfw-tqc",
+    "title": "DRFW-TQC: Reinforcement Learning for Robotic Strawberry Picking with Dynamic Regularization and Feature Weighting",
+    "authors": ["Anping Zheng", "Zirui Fang", "Zixuan Li", "Hao Dong", "Ke Li"],
+    "coFirstAuthors": ["Anping Zheng", "Zirui Fang"],
+    "type": "accepted",
+    "venue": "AgriEngineering",
+    "year": 2025,
+    "shortName": "DRFW-TQC",
+    "figure": "assets/figures/drfw-tqc.png",
+    "thumbnail": "assets/figures/drfw-tqc-thumb.webp",
+    "alt": "DRFW-TQC training framework connecting the strawberry-picking environment, replay buffer, actor and critic networks. Figure 3.",
+    "tags": [{"text": "Paper", "link": "https://doi.org/10.3390/agriengineering7070208"}, {"text": "Code", "link": "https://github.com/pinanzh/DRFW-TQC"}]
+  },
+  {
+    "id": "underwater-ssm",
+    "title": "A deep learning framework based on structured space model for detecting small objects in complex underwater environments",
+    "authors": ["Yaoming Zhuang", "Jiaming Liu", "Haoyang Zhao", "Longyu Ma", "Zirui Fang", "Li Li", "Chengdong Wu", "Wei Cui", "Zhanlin Liu"],
+    "type": "accepted",
+    "venue": "Communications Engineering",
+    "year": 2025,
+    "shortName": "UWNet",
+    "figure": "assets/figures/uwnet.png",
+    "thumbnail": "assets/figures/uwnet-thumb.webp",
+    "alt": "UWNet research pipeline, from underwater datasets and network design to detection and marine monitoring. Figure 1.",
+    "tags": [{"text": "Paper", "link": "https://doi.org/10.1038/s44172-025-00367-9"}, {"text": "Code", "link": "https://github.com/JML123123/UWNet"}]
+  },
+  {
+    "id": "ec-pdh",
+    "title": "Prediction of Protein-DNA Interface Hot Spots Based on Empirical Mode Decomposition and Machine Learning",
+    "authors": ["Zirui Fang", "Zixuan Li", "Ming Li", "Zhenyu Yue", "Ke Li"],
+    "type": "accepted",
+    "venue": "Genes",
+    "year": 2024,
+    "shortName": "EC-PDH",
+    "figure": "assets/figures/ec-pdh.png",
+    "thumbnail": "assets/figures/ec-pdh-thumb.webp",
+    "alt": "EC-PDH workflow showing the source data, feature extraction, feature selection and model prediction. Figure 1.",
+    "tags": [{"text": "Paper", "link": "https://doi.org/10.3390/genes15060676"}, {"text": "Code", "link": "https://github.com/zirui0516/EC-PDH"}]
+  }
+]
