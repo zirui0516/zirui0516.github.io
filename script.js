@@ -29,3 +29,28 @@ if (links.length) {
   document.fonts.ready.then(scheduleUpdate);
   markCurrentSection();
 }
+
+async function showPageViews() {
+  const count = document.querySelector("[data-view-count]");
+  const site = "https://zirui0516.github.io";
+  if (!count || location.origin !== site) return;
+
+  const query = new URLSearchParams({ url: site + "/", output: "json" });
+  try {
+    const response = await fetch(`https://hitscounter.dev/api/hit?${query}`, {
+      cache: "no-store",
+      credentials: "omit",
+      referrerPolicy: "no-referrer",
+      signal: AbortSignal.timeout?.(10000)
+    });
+    if (!response.ok) return;
+    const { total_hits: total } = await response.json();
+    if (Number.isSafeInteger(total) && total > 0) {
+      count.textContent = total.toLocaleString("en-US");
+    }
+  } catch {
+    // Keep the dash if the service is unavailable. Retrying a hit could count it twice.
+  }
+}
+
+showPageViews();
